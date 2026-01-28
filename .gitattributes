@@ -1,0 +1,2 @@
+semantic_network_data/*.json filter=lfs diff=lfs merge=lfs -text
+semantic_network_data/*.npz filter=lfs diff=lfs merge=lfs -text
